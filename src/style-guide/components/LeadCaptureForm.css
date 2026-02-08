@@ -1,0 +1,99 @@
+.lead-capture-form {
+  margin: 60px 0;
+  padding: 40px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.lead-magnet-text {
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin: 0 0 24px;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.email-input {
+  width: 100%;
+  padding: 14px 18px;
+  font-size: 1rem;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  font-family: inherit;
+  transition: border-color 0.2s ease, background-color 0.3s ease, color 0.3s ease;
+  box-sizing: border-box;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.email-input:focus {
+  outline: none;
+  border-color: var(--text-primary);
+}
+
+.email-input.error {
+  border-color: #d32f2f;
+}
+
+.error-message {
+  display: block;
+  color: #d32f2f;
+  font-size: 0.875rem;
+  margin-top: 8px;
+}
+
+.download-button {
+  width: 100%;
+  padding: 16px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  background: var(--text-primary);
+  color: var(--bg-primary);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+  font-family: inherit;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.download-button:hover {
+  opacity: 0.9;
+}
+
+.download-button:active {
+  transform: scale(0.98);
+}
+
+.download-button:focus {
+  outline: 2px solid #1a1a1a;
+  outline-offset: 2px;
+}
+
+.lead-capture-form.success {
+  text-align: center;
+}
+
+.success-message {
+  font-size: 1.125rem;
+  color: #2e7d32;
+  margin: 0;
+  font-weight: 500;
+}
+
+@media (min-width: 768px) {
+  .lead-capture-form {
+    padding: 48px;
+  }
+}

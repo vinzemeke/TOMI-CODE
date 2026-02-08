@@ -1,0 +1,82 @@
+.ethnicity-selector {
+  margin-bottom: 40px;
+  transition: opacity 0.3s ease;
+}
+
+.ethnicity-selector.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.selector-label {
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.875rem;
+  transition: color 0.3s ease;
+}
+
+.optional-label {
+  text-transform: none;
+  font-weight: 400;
+  color: var(--text-tertiary);
+  font-style: italic;
+}
+
+.ethnicity-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.ethnicity-option {
+  background: var(--bg-secondary);
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  padding: 16px 20px;
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+  font-family: inherit;
+}
+
+.ethnicity-option:hover:not(:disabled) {
+  border-color: var(--border-hover);
+  background: var(--bg-primary);
+}
+
+.ethnicity-option.selected {
+  border-color: var(--text-primary);
+  background: var(--text-primary);
+  color: var(--bg-primary);
+  font-weight: 500;
+}
+
+.ethnicity-option:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.ethnicity-option:focus:not(:disabled) {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+}
+
+@media (min-width: 640px) {
+  .ethnicity-options {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .ethnicity-options {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

@@ -1,0 +1,64 @@
+.vibe-selector {
+  margin-bottom: 40px;
+}
+
+.selector-label {
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.875rem;
+  transition: color 0.3s ease;
+}
+
+.vibe-options {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.vibe-option {
+  background: var(--bg-secondary);
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  padding: 16px 20px;
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  font-family: inherit;
+}
+
+.vibe-option:hover {
+  border-color: var(--border-hover);
+  background: var(--bg-primary);
+}
+
+.vibe-option.selected {
+  border-color: var(--text-primary);
+  background: var(--text-primary);
+  color: var(--bg-primary);
+  font-weight: 500;
+}
+
+.vibe-option:focus {
+  outline: 2px solid #1a1a1a;
+  outline-offset: 2px;
+}
+
+@media (min-width: 640px) {
+  .vibe-options {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .vibe-options {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

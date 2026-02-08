@@ -1,0 +1,69 @@
+.photo-type-selector {
+  margin-bottom: 40px;
+  transition: opacity 0.3s ease;
+}
+
+.photo-type-selector.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.selector-label {
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.875rem;
+  transition: color 0.3s ease;
+}
+
+.photo-type-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.photo-type-option {
+  background: var(--bg-secondary);
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  padding: 16px 20px;
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+  font-family: inherit;
+}
+
+.photo-type-option:hover:not(:disabled) {
+  border-color: var(--border-hover);
+  background: var(--bg-primary);
+}
+
+.photo-type-option.selected {
+  border-color: var(--text-primary);
+  background: var(--text-primary);
+  color: var(--bg-primary);
+  font-weight: 500;
+}
+
+.photo-type-option:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.photo-type-option:focus:not(:disabled) {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+}
+
+@media (min-width: 640px) {
+  .photo-type-options {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
